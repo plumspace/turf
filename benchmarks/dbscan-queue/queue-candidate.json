@@ -1,0 +1,66 @@
+{
+  "tiny": {
+    "n": 12,
+    "peak": 4,
+    "entries": 12,
+    "queries": 12,
+    "distanceCalls": 39,
+    "clusters": 3
+  },
+  "sparse": {
+    "n": 1200,
+    "peak": 0,
+    "entries": 0,
+    "queries": 1200,
+    "distanceCalls": 1200,
+    "clusters": 0
+  },
+  "fixture": {
+    "n": 500,
+    "peak": 287,
+    "entries": 481,
+    "queries": 505,
+    "distanceCalls": 2051,
+    "clusters": 14
+  },
+  "stops": {
+    "n": 2400,
+    "peak": 200,
+    "entries": 2400,
+    "queries": 2400,
+    "distanceCalls": 9564,
+    "clusters": 12
+  },
+  "dense": {
+    "n": 1600,
+    "peak": 1600,
+    "entries": 1600,
+    "queries": 1600,
+    "distanceCalls": 6397,
+    "clusters": 1
+  },
+  "route100m": {
+    "n": 1142,
+    "peak": 137,
+    "entries": 1003,
+    "queries": 1171,
+    "distanceCalls": 4173,
+    "clusters": 78
+  },
+  "route1km": {
+    "n": 1142,
+    "peak": 939,
+    "entries": 1141,
+    "queries": 1142,
+    "distanceCalls": 8956,
+    "clusters": 3
+  },
+  "highThreshold": {
+    "n": 500,
+    "peak": 0,
+    "entries": 0,
+    "queries": 500,
+    "distanceCalls": 250000,
+    "clusters": 0
+  }
+}

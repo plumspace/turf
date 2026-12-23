@@ -1,0 +1,380 @@
+{
+  "node": "v24.24.0",
+  "system": "win32",
+  "arch": "x64",
+  "order": "reverse",
+  "suite": "routes",
+  "summary": {
+    "firstTiny": {
+      "base": {
+        "med": 0.9589500000000015,
+        "mad": 0.07244999999999635
+      },
+      "candidate": {
+        "med": 0.9679500000000019,
+        "mad": 0.027549999999997965
+      },
+      "changePct": 0.9385265133740273,
+      "pairedChangePct": -0.9965185735580029,
+      "lower": 9
+    },
+    "highThreshold": {
+      "base": {
+        "med": 29.994624999999992,
+        "mad": 0.7202750000000009
+      },
+      "candidate": {
+        "med": 30.08419999999999,
+        "mad": 0.7301249999999726
+      },
+      "changePct": 0.29863683910031913,
+      "pairedChangePct": -0.023095587822985486,
+      "lower": 8
+    },
+    "route1km": {
+      "base": {
+        "med": 13.35152500000001,
+        "mad": 0.34782499999998606
+      },
+      "candidate": {
+        "med": 6.306550000000001,
+        "mad": 0.12749999999999773
+      },
+      "changePct": -52.765320815412494,
+      "pairedChangePct": -52.67496163202031,
+      "lower": 16
+    },
+    "route100m": {
+      "base": {
+        "med": 7.685800000000015,
+        "mad": 0.27657500000000823
+      },
+      "candidate": {
+        "med": 5.644149999999996,
+        "mad": 0.1620499999999936
+      },
+      "changePct": -26.563923078924955,
+      "pairedChangePct": -26.767763935203128,
+      "lower": 14
+    },
+    "maxRssMiB": {
+      "base": {
+        "med": 130.578125,
+        "mad": 0.18359375
+      },
+      "candidate": {
+        "med": 130.73828125,
+        "mad": 0.05078125
+      },
+      "changePct": 0.12265166925931048,
+      "pairedChangePct": 0.06728201420984625,
+      "lower": 7
+    }
+  },
+  "rows": [
+    {
+      "first": "candidate",
+      "candidate": {
+        "firstTiny": 0.9399000000000086,
+        "highThreshold": 37.633300000000006,
+        "route1km": 6.430599999999998,
+        "route100m": 5.758399999999995,
+        "maxRssMiB": 130.7578125,
+        "check": 458
+      },
+      "base": {
+        "firstTiny": 0.9440000000000026,
+        "highThreshold": 32.25354999999999,
+        "route1km": 13.357200000000006,
+        "route100m": 7.903750000000002,
+        "maxRssMiB": 130.7265625,
+        "check": 458
+      }
+    },
+    {
+      "first": "base",
+      "base": {
+        "firstTiny": 0.9528999999999996,
+        "highThreshold": 30.401300000000006,
+        "route1km": 12.651399999999995,
+        "route100m": 8.342500000000001,
+        "maxRssMiB": 130.40625,
+        "check": 458
+      },
+      "candidate": {
+        "firstTiny": 0.964100000000002,
+        "highThreshold": 29.78869999999999,
+        "route1km": 6.3732499999999845,
+        "route100m": 5.532449999999983,
+        "maxRssMiB": 130.703125,
+        "check": 458
+      }
+    },
+    {
+      "first": "candidate",
+      "candidate": {
+        "firstTiny": 0.9684000000000026,
+        "highThreshold": 30.494199999999992,
+        "route1km": 6.406949999999995,
+        "route100m": 8.56280000000001,
+        "maxRssMiB": 130.34765625,
+        "check": 458
+      },
+      "base": {
+        "firstTiny": 0.8775000000000119,
+        "highThreshold": 33.07245,
+        "route1km": 15.317900000000009,
+        "route100m": 8.046850000000006,
+        "maxRssMiB": 130.49609375,
+        "check": 458
+      }
+    },
+    {
+      "first": "base",
+      "base": {
+        "firstTiny": 1.0703000000000031,
+        "highThreshold": 30.730700000000013,
+        "route1km": 12.47475,
+        "route100m": 7.487050000000011,
+        "maxRssMiB": 130.37109375,
+        "check": 458
+      },
+      "candidate": {
+        "firstTiny": 0.9078999999999979,
+        "highThreshold": 29.293200000000013,
+        "route1km": 5.903750000000002,
+        "route100m": 5.3065,
+        "maxRssMiB": 130.6875,
+        "check": 458
+      }
+    },
+    {
+      "first": "candidate",
+      "candidate": {
+        "firstTiny": 0.9066000000000116,
+        "highThreshold": 29.41495000000002,
+        "route1km": 5.714499999999987,
+        "route100m": 5.290600000000012,
+        "maxRssMiB": 131.1640625,
+        "check": 458
+      },
+      "base": {
+        "firstTiny": 1.1643000000000114,
+        "highThreshold": 29.36994999999999,
+        "route1km": 12.79495,
+        "route100m": 7.726500000000016,
+        "maxRssMiB": 130.3671875,
+        "check": 458
+      }
+    },
+    {
+      "first": "base",
+      "base": {
+        "firstTiny": 1.1218999999999966,
+        "highThreshold": 29.29015000000001,
+        "route1km": 13.646450000000016,
+        "route100m": 7.396800000000013,
+        "maxRssMiB": 130.83984375,
+        "check": 458
+      },
+      "candidate": {
+        "firstTiny": 1.412700000000001,
+        "highThreshold": 37.28989999999999,
+        "route1km": 8.228049999999996,
+        "route100m": 5.6930499999999995,
+        "maxRssMiB": 130.5234375,
+        "check": 458
+      }
+    },
+    {
+      "first": "candidate",
+      "candidate": {
+        "firstTiny": 1.0267000000000053,
+        "highThreshold": 31.280600000000007,
+        "route1km": 6.482650000000007,
+        "route100m": 6.567000000000007,
+        "maxRssMiB": 130.453125,
+        "check": 458
+      },
+      "base": {
+        "firstTiny": 1.1367999999999938,
+        "highThreshold": 29.013949999999994,
+        "route1km": 13.305450000000008,
+        "route100m": 7.42165,
+        "maxRssMiB": 130.96484375,
+        "check": 458
+      }
+    },
+    {
+      "first": "base",
+      "base": {
+        "firstTiny": 0.8954999999999984,
+        "highThreshold": 35.22009999999999,
+        "route1km": 13.2834,
+        "route100m": 7.375399999999985,
+        "maxRssMiB": 130.890625,
+        "check": 458
+      },
+      "candidate": {
+        "firstTiny": 0.9845000000000113,
+        "highThreshold": 29.79764999999999,
+        "route1km": 7.008949999999999,
+        "route100m": 5.595249999999993,
+        "maxRssMiB": 130.6328125,
+        "check": 458
+      }
+    },
+    {
+      "first": "candidate",
+      "candidate": {
+        "firstTiny": 0.9816000000000003,
+        "highThreshold": 33.05895000000001,
+        "route1km": 6.184950000000015,
+        "route100m": 5.553300000000007,
+        "maxRssMiB": 130.6875,
+        "check": 458
+      },
+      "base": {
+        "firstTiny": 1.1858000000000004,
+        "highThreshold": 29.48384999999999,
+        "route1km": 13.345850000000013,
+        "route100m": 8.099400000000003,
+        "maxRssMiB": 130.734375,
+        "check": 458
+      }
+    },
+    {
+      "first": "base",
+      "base": {
+        "firstTiny": 1.1787999999999954,
+        "highThreshold": 31.68244999999999,
+        "route1km": 14.404300000000006,
+        "route100m": 8.255500000000012,
+        "maxRssMiB": 130.3828125,
+        "check": 458
+      },
+      "candidate": {
+        "firstTiny": 1.0556000000000125,
+        "highThreshold": 30.058399999999992,
+        "route1km": 6.150199999999984,
+        "route100m": 5.57650000000001,
+        "maxRssMiB": 130.85546875,
+        "check": 458
+      }
+    },
+    {
+      "first": "candidate",
+      "candidate": {
+        "firstTiny": 0.9620000000000033,
+        "highThreshold": 29.87985000000002,
+        "route1km": 6.275949999999995,
+        "route100m": 5.4041500000000156,
+        "maxRssMiB": 130.76171875,
+        "check": 458
+      },
+      "base": {
+        "firstTiny": 0.9380000000000024,
+        "highThreshold": 31.78004999999999,
+        "route1km": 13.994050000000016,
+        "route100m": 7.6451000000000136,
+        "maxRssMiB": 130.78515625,
+        "check": 458
+      }
+    },
+    {
+      "first": "base",
+      "base": {
+        "firstTiny": 0.9495000000000005,
+        "highThreshold": 29.71480000000001,
+        "route1km": 13.66289999999998,
+        "route100m": 8.107249999999993,
+        "maxRssMiB": 130.609375,
+        "check": 458
+      },
+      "candidate": {
+        "firstTiny": 0.9346999999999923,
+        "highThreshold": 28.569249999999997,
+        "route1km": 6.215000000000003,
+        "route100m": 5.853999999999985,
+        "maxRssMiB": 130.75390625,
+        "check": 458
+      }
+    },
+    {
+      "first": "candidate",
+      "candidate": {
+        "firstTiny": 0.9675000000000011,
+        "highThreshold": 28.97789999999999,
+        "route1km": 6.175600000000003,
+        "route100m": 5.55265,
+        "maxRssMiB": 130.8984375,
+        "check": 458
+      },
+      "base": {
+        "firstTiny": 1.065400000000011,
+        "highThreshold": 29.035799999999995,
+        "route1km": 12.967250000000007,
+        "route100m": 7.543549999999982,
+        "maxRssMiB": 131.0390625,
+        "check": 458
+      }
+    },
+    {
+      "first": "base",
+      "base": {
+        "firstTiny": 0.9650000000000034,
+        "highThreshold": 29.430699999999987,
+        "route1km": 13.39085,
+        "route100m": 7.762750000000011,
+        "maxRssMiB": 130.546875,
+        "check": 458
+      },
+      "candidate": {
+        "firstTiny": 0.9369999999999976,
+        "highThreshold": 30.237099999999998,
+        "route1km": 6.337150000000008,
+        "route100m": 6.483449999999976,
+        "maxRssMiB": 130.72265625,
+        "check": 458
+      }
+    },
+    {
+      "first": "candidate",
+      "candidate": {
+        "firstTiny": 0.9950000000000045,
+        "highThreshold": 30.109999999999985,
+        "route1km": 6.212350000000015,
+        "route100m": 5.748149999999981,
+        "maxRssMiB": 130.77734375,
+        "check": 458
+      },
+      "base": {
+        "firstTiny": 0.897199999999998,
+        "highThreshold": 29.823199999999986,
+        "route1km": 13.83005,
+        "route100m": 7.579400000000021,
+        "maxRssMiB": 130.5078125,
+        "check": 458
+      }
+    },
+    {
+      "first": "base",
+      "base": {
+        "firstTiny": 0.9142000000000081,
+        "highThreshold": 30.16605,
+        "route1km": 13.167100000000005,
+        "route100m": 7.304000000000002,
+        "maxRssMiB": 130.46875,
+        "check": 458
+      },
+      "candidate": {
+        "firstTiny": 0.9684000000000026,
+        "highThreshold": 45.436449999999994,
+        "route1km": 6.615000000000009,
+        "route100m": 7.912800000000004,
+        "maxRssMiB": 130.765625,
+        "check": 458
+      }
+    }
+  ]
+}
